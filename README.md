@@ -1,26 +1,25 @@
-# 👋 Hi, I’m @amirtechnoide
-### Senior Frontend Developer & UI/UX Designer
+<h1 align="center">Hey, I'm Amir 👋</h1>
 
-- 🚀 **Expertise**: Specializing in building high-performance, scalable web applications with a focus on user-centric design.
-- 🎨 **UI/UX Strategy**: Bridging the gap between design and code by creating robust Design Systems and intuitive user journeys.
-- 🛠️ **Tech Stack**: Expert in **React**, **Next.js**, **TypeScript**, and **Tailwind CSS**.
-- 🤝 **Collaboration**: Open to architectural challenges, innovative open-source projects, and mentoring.
+<p align="center">
+  <b>Senior Front-End Developer · UI/UX Designer</b><br>
+</p>
 
----
-
-### 🛠️ Technical Toolkit
-
-| Category | Technologies & Tools |
-| :--- | :--- |
-| **Frontend** | React, Next.js, Redux Toolkit, TanStack Query, Framer Motion |
-| **Design** | Figma, Adobe XD, Design Systems, Prototyping, Wireframing |
-
+<p align="center">
+  <a href="https://www.linkedin.com/in/amir-tchakounte-87b2291a1/"><img src="https://img.shields.io/badge/LinkedIn-111C35?style=for-the-badge" alt="LinkedIn"></a>
+  <a href="mailto:amirzoutor@gmail.com"><img src="https://img.shields.io/badge/Email-C19A2E?style=for-the-badge" alt="Email"></a>
+  <img src="https://img.shields.io/badge/Open_to-Remote_work-2E7D5B?style=for-the-badge" alt="Open to remote work">
+</p>
 
 ---
 
-### 📫 Connect with me
-- 📞 **Phone/WhatsApp**: [+237 693 18 84 64](tel:+237693188464)
-- 📧 **Email**: [amirzouton@gmail.com](mailto:amirzouton@gmail.com)
-- 💼 **LinkedIn**: [https://www.linkedin.com/in/amir-tchakounte-87b2291a1/]
+### ⚡ About me
 
----
+- 🎨 Five years turning ideas into interfaces: design systems, product UIs and brand identities
+- 🌍 Based in Lagos, Nigeria. I have worked with teams in Cameroon, Nigeria and Germany
+- 🧑‍🏫 I taught Scratch, HTML, CSS and JavaScript to children aged 4 to 18
+- 🏆 1st place, SDG Innovation Challenge Africa 2022, with the CheckMe app
+- 💬 French (native) · English (professional)
+
+
+
+<p align="center"><i>Good design is invisible. Good code is too.</i></p>
